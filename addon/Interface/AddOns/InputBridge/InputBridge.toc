@@ -1,0 +1,9 @@
+## Interface: 11200
+## Title: InputBridge
+## Notes: Minimal WoW input bridge (IME commit only).
+## Author: Codex
+## Version: 0.1.0
+## SavedVariablesPerCharacter: InputBridgeDB
+
+InputBridge.lua
+Bindings.xml

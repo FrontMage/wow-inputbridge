@@ -1,0 +1,5 @@
+<Bindings>
+  <Binding name="INPUTBRIDGE_STATUS" header="InputBridge">
+    RunScript('SlashCmdList["INPUTBRIDGE"]("status")')
+  </Binding>
+</Bindings>

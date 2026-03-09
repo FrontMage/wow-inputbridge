@@ -1,0 +1,6 @@
+# build outputs
+dll/*.dll
+dll/*.o
+
+# misc
+.DS_Store
